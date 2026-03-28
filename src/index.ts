@@ -122,6 +122,8 @@ app.use('*', async (c, next) => {
 
 // ── Health ──────────────────────────────────────────────────────────────────
 
+app.get("/", (c) => c.json({ service: 'echo-tool-discovery', status: 'operational' }));
+
 app.get('/health', async (c) => {
   const v = c.env.WORKER_VERSION || '1.0.0';
   let dbOk = false;
