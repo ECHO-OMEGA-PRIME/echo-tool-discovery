@@ -29,3 +29,7 @@ service = "echo-knowledge-forge"
 
 [triggers]
 crons = ["0 */12 * * *", "0 0 * * 1"]
+
+[[analytics_engine_datasets]]
+binding = "ANALYTICS"
+dataset = "echo_metrics"
